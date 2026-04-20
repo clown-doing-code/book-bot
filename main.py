@@ -14,10 +14,10 @@ if len(sys.argv) == 2:
 
         print(
             "============ BOOKBOT ============\n"
-            + f"Analyzing book found at {sys.argv[1]}...\n"
-            + "----------- Word Count ----------\n"
-            + f"Found {num_words} total words\n"
-            + "--------- Character Count -------"
+            + f"Analizando libro encontrado en la ruta {sys.argv[1]}...\n"
+            + "----------- Conteo de Palabras ----------\n"
+            + f"Se han encontrado un total de {num_words} palabras\n"
+            + "--------- Carácteres encontrados -------"
         )
         # print(dict_list)
         for dict in dict_list:
