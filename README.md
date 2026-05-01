@@ -60,4 +60,4 @@ book-bot/
    - `count_words(text)` - Splits text and counts non-empty words
    - `count_characters(text)` - Returns dictionary of character frequencies (lowercase)
    - `get_dict_list(characters_dict)` - Converts to sorted list by frequency (descending)
-3. Results are printed to console with Spanish-formatted output
+3. Results are printed to console

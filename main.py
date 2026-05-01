@@ -23,7 +23,7 @@ if len(sys.argv) == 2:
         for dict in dict_list:
             if dict["char"].isalpha():
                 print(f"{dict['char']}: {dict['num']}")
-        print("============= END ===============")
+        print("============= FIN ===============")
 
     def get_book_text(path):
         with open(path) as f:
