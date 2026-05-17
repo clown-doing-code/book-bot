@@ -4,11 +4,11 @@ from stats import count_characters, count_words, get_dict_list
 
 if len(sys.argv) == 2:
 
-    def main():
+    def main() -> str | None:
 
         book_path = sys.argv[1]
-        text = get_book_text(book_path)
-        num_words = count_words(text)
+        text: str = get_book_text(book_path)
+        num_words: int = count_words(text)
         num_characters = count_characters(text)
         dict_list = get_dict_list(num_characters)
 
@@ -25,7 +25,7 @@ if len(sys.argv) == 2:
                 print(f"{dict['char']}: {dict['num']}")
         print("============= FIN ===============")
 
-    def get_book_text(path):
+    def get_book_text(path: str) -> str:
         with open(path) as f:
             file_content = f.read()
 

@@ -1,6 +1,6 @@
-def count_words(text):
-    num_words = []
-    words = text.split()
+def count_words(text: str) -> int:
+    num_words: list = []
+    words: list[str] = text.split()
     for word in words:
         if word:
             num_words.append(word)
@@ -8,12 +8,12 @@ def count_words(text):
     return len(num_words)
 
 
-def count_characters(text):
+def count_characters(text: str) -> dict[str, int]:
     # Empty dictionary
-    characters_dict = {}
+    characters_dict: dict[str, int] = {}
 
     # Turn the text into lowercase
-    characters = text.lower()
+    characters: str = text.lower()
 
     # Initiate a for loop to iterate through all the characters of the text
     for character in characters:
@@ -29,10 +29,10 @@ def count_characters(text):
 
 
 # Receive a dictionary as a parameter
-def get_dict_list(characters_dict):
+def get_dict_list(characters_dict: dict[str, int]) -> list[dict]:
 
     # Initiate an empty list
-    dict_list = []
+    dict_list: list = []
 
     # Iterate over the dictionary
     for char in characters_dict:
@@ -51,5 +51,5 @@ def get_dict_list(characters_dict):
 
 
 # Helpin function to the the the "num" key from a dictionary
-def sorting_helper(characters_dict):
+def sorting_helper(characters_dict: dict[str, int]) -> int:
     return characters_dict["num"]
