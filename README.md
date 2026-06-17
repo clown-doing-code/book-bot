@@ -59,5 +59,5 @@ book-bot/
 2. **stats.py** provides three key functions:
    - `count_words(text)` - Splits text and counts non-empty words
    - `count_characters(text)` - Returns dictionary of character frequencies (lowercase)
-   - `get_dict_list(characters_dict)` - Converts to sorted list by frequency (descending)
+   - `chars_dict_to_sorted_list(characters_dict)` - Converts to sorted list of tuples
 3. Results are printed to console
