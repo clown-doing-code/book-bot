@@ -29,7 +29,7 @@ def count_characters(text: str) -> dict[str, int]:
 
 
 # Receive a dictionary as a parameter
-def get_dict_list(characters_dict: dict[str, int]) -> list[dict]:
+def get_dict_list(characters_dict: dict[str, int]) -> list[dict[str, str]]:
 
     # Initiate an empty list
     dict_list: list = []
@@ -53,3 +53,17 @@ def get_dict_list(characters_dict: dict[str, int]) -> list[dict]:
 # Helpin function to the the the "num" key from a dictionary
 def sorting_helper(characters_dict: dict[str, int]) -> int:
     return characters_dict["num"]
+
+
+def chars_dict_to_sorted_list(char_dict: dict[str, int]) -> list[tuple[str, int]]:
+    new_char_list: list[tuple[str, int]] = []
+
+    for char in char_dict:
+        new_char_list.append((char, char_dict[char]))
+
+    return sorted(new_char_list, key=sort_on, reverse=True)
+
+
+def sort_on(characters: tuple[str, int]) -> int:
+    char, count = characters
+    return count
